@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import {
   Activity, ArrowDownRight, ArrowUpRight, Bell, Bookmark, CalendarDays,
   ChevronDown, ChevronLeft, ChevronRight, CircleHelp, Command, Download,
-  Eye, FileChartColumnIncreasing, Heart, Home, LayoutDashboard, MessageCircle,
+  Eye, BarChart3, Heart, Home, LayoutDashboard, MessageCircle,
   MoreHorizontal, MousePointer2, Plus, Search, Settings2, Share2, Sparkles,
   TrendingUp, Users, Video, Zap
 } from 'lucide-react';
